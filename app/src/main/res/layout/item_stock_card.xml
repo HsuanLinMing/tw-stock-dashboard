@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginVertical="6dp"
+    android:clickable="true"
+    android:focusable="true"
+    app:cardCornerRadius="16dp"
+    app:cardElevation="2dp"
+    app:rippleColor="?attr/colorControlHighlight">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="@dimen/card_padding">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/textCode"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textColor="?attr/colorOnSurfaceVariant"
+                    android:textSize="@dimen/text_code"
+                    tools:text="2330" />
+
+                <TextView
+                    android:id="@+id/textName"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:textColor="?attr/colorOnSurface"
+                    android:textSize="@dimen/text_name"
+                    android:textStyle="bold"
+                    tools:text="台積電" />
+            </LinearLayout>
+
+            <androidx.compose.ui.platform.ComposeView
+                android:id="@+id/trendBadge"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_vertical" />
+        </LinearLayout>
+
+        <!-- Row: 開盤 / 收盤 -->
+        <LinearLayout
+            style="@style/PriceRow"
+            android:layout_marginTop="@dimen/card_gap">
+
+            <TextView style="@style/PriceLabel" android:text="@string/label_opening" />
+            <TextView android:id="@+id/textOpening" style="@style/PriceValue" tools:text="500.00" />
+            <TextView style="@style/PriceLabel" android:text="@string/label_closing" />
+            <TextView android:id="@+id/textClosing" style="@style/PriceValueBold" tools:text="510.00" />
+        </LinearLayout>
+
+        <!-- Row: 最高 / 最低 -->
+        <LinearLayout
+            style="@style/PriceRow"
+            android:layout_marginTop="6dp">
+
+            <TextView style="@style/PriceLabel" android:text="@string/label_highest" />
+            <TextView android:id="@+id/textHighest" style="@style/PriceValue" tools:text="512.00" />
+            <TextView style="@style/PriceLabel" android:text="@string/label_lowest" />
+            <TextView android:id="@+id/textLowest" style="@style/PriceValue" tools:text="498.00" />
+        </LinearLayout>
+
+        <!-- Row: 漲跌價差 / 月平均價 -->
+        <LinearLayout
+            style="@style/PriceRow"
+            android:layout_marginTop="6dp">
+
+            <TextView style="@style/PriceLabel" android:text="@string/label_change" />
+            <TextView android:id="@+id/textChange" style="@style/PriceValueBold" tools:text="+10.00" />
+            <TextView style="@style/PriceLabel" android:text="@string/label_monthly_avg" />
+            <TextView android:id="@+id/textMonthlyAvg" style="@style/PriceValue" tools:text="505.00" />
+        </LinearLayout>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginTop="@dimen/card_gap"
+            android:background="?attr/colorOutlineVariant" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/card_gap"
+            android:orientation="horizontal"
+            android:weightSum="3">
+
+            <LinearLayout style="@style/VolumeCell">
+                <TextView style="@style/VolumeLabel" android:text="@string/label_transaction" />
+                <TextView android:id="@+id/textTransaction" style="@style/VolumeValue" tools:text="40,123" />
+            </LinearLayout>
+
+            <LinearLayout style="@style/VolumeCell">
+                <TextView style="@style/VolumeLabel" android:text="@string/label_trade_volume" />
+                <TextView android:id="@+id/textTradeVolume" style="@style/VolumeValue" tools:text="12,345,678" />
+            </LinearLayout>
+
+            <LinearLayout style="@style/VolumeCell">
+                <TextView style="@style/VolumeLabel" android:text="@string/label_trade_value" />
+                <TextView android:id="@+id/textTradeValue" style="@style/VolumeValue" tools:text="6,300,000,000" />
+            </LinearLayout>
+        </LinearLayout>
+
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Taiwan stock convention: 漲紅、跌綠 -->
+    <color name="stock_up">#D32F2F</color>
+    <color name="stock_down">#1B873F</color>
+    <color name="stock_up_bg">#FFE6E6</color>
+    <color name="stock_down_bg">#E2F4E7</color>
+
+    <color name="md_seed">#3D5AFE</color>
+</resources>

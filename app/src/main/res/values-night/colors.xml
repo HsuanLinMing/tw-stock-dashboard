@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Night mode 用稍亮的紅綠，深底色才看得清楚 -->
+    <color name="stock_up">#FF6B6B</color>
+    <color name="stock_down">#7FD89A</color>
+    <color name="stock_up_bg">#3A1F1F</color>
+    <color name="stock_down_bg">#1F3326</color>
+</resources>
